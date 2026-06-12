@@ -61,6 +61,14 @@ export default function Hero() {
         className="absolute top-1/2 -left-32 h-96 w-96 rounded-full bg-biru-200/30 blur-3xl"
         aria-hidden="true"
       />
+      <div
+        className="absolute -bottom-40 left-1/2 -translate-x-1/2 h-[30rem] w-[30rem] rounded-full bg-gradient-to-t from-emas-200/10 via-emas-300/5 to-transparent blur-3xl"
+        aria-hidden="true"
+      />
+      <div
+        className="absolute top-0 left-1/2 -translate-x-1/2 h-px w-1/2 bg-gradient-to-r from-transparent via-merah-300/50 to-transparent"
+        aria-hidden="true"
+      />
 
       <div className="container-custom relative grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
         {/* Text content */}
@@ -119,8 +127,8 @@ export default function Hero() {
             className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto pt-2"
           >
             <a
-              href="#kontak"
-              onClick={handleScrollTo('kontak')}
+              href="#bergabung"
+              onClick={handleScrollTo('bergabung')}
               className="btn-primary group"
             >
               Mulai Berkarya

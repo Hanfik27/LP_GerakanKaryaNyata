@@ -106,8 +106,8 @@ export default function Navbar() {
 
         {/* CTA Desktop */}
         <a
-          href="#kontak"
-          onClick={(e) => handleNavClick(e, 'kontak')}
+          href="#bergabung"
+          onClick={(e) => handleNavClick(e, 'bergabung')}
           className="hidden lg:inline-flex items-center justify-center rounded-full bg-merah-600 px-6 py-2.5 text-sm font-semibold text-white shadow-glow transition-all duration-300 hover:bg-merah-700 hover:-translate-y-0.5"
         >
           Bergabung
@@ -155,8 +155,8 @@ export default function Navbar() {
               ))}
               <li className="pt-2">
                 <a
-                  href="#kontak"
-                  onClick={(e) => handleNavClick(e, 'kontak')}
+                  href="#bergabung"
+                  onClick={(e) => handleNavClick(e, 'bergabung')}
                   className="block rounded-xl bg-merah-600 px-4 py-3 text-center text-base font-semibold text-white shadow-glow"
                 >
                   Bergabung

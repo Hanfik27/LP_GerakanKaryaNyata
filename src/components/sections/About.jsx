@@ -87,10 +87,13 @@ export default function About() {
             </p>
           </div>
           <div
-            className="flex h-24 w-24 sm:h-28 sm:w-28 shrink-0 items-center justify-center rounded-full bg-gradient-to-br from-merah-600 via-merah-500 to-emas-500 text-white shadow-glow font-display text-3xl sm:text-4xl font-extrabold"
+            className="flex h-24 w-24 sm:h-28 sm:w-28 shrink-0 items-center justify-center rounded-full shadow-glow overflow-hidden"
             aria-hidden="true"
           >
-            ID
+            <svg viewBox="0 0 120 120" className="w-full h-full">
+              <rect x="0" y="0" width="120" height="60" fill="#dc2626" />
+              <rect x="0" y="60" width="120" height="60" fill="#ffffff" />
+            </svg>
           </div>
         </motion.div>
       </div>

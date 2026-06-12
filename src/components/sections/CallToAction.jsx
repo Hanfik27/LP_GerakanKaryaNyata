@@ -9,7 +9,7 @@ import { fadeUp, scaleIn, staggerContainer, viewportOnce } from '../../lib/anima
  */
 export default function CallToAction() {
   return (
-    <section className="relative overflow-hidden py-20 md:py-28" aria-label="Ajakan bergabung">
+    <section id="bergabung" className="relative overflow-hidden py-20 md:py-28" aria-label="Ajakan bergabung">
       <div className="absolute inset-0 bg-cta-gradient" aria-hidden="true" />
       <div className="absolute inset-0 bg-grid-light opacity-60" aria-hidden="true" />
       <div className="absolute inset-0 bg-noise" aria-hidden="true" />
@@ -64,7 +64,7 @@ export default function CallToAction() {
           </motion.p>
 
           <motion.div variants={fadeUp} className="pt-2">
-            <a href="#kontak" className="btn-light group">
+            <a href="#bergabung" className="btn-light group">
               Gabung Sekarang
               <ArrowRight
                 size={18}

@@ -49,7 +49,7 @@ export default function Testimonials() {
             <motion.figure
               key={testimonial.id}
               variants={fadeUp}
-              className="group relative flex flex-col gap-6 rounded-3xl border border-slate-100 bg-white p-8 shadow-card transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover"
+              className="group relative flex flex-col gap-6 rounded-3xl border border-slate-100 bg-white p-8 shadow-card-testimonial transition-all duration-300 hover:-translate-y-2 hover:shadow-card-hover"
             >
               <div
                 className={`absolute top-0 left-8 -translate-y-1/2 h-10 w-10 rounded-full flex items-center justify-center shadow-md ${accentBar[testimonial.color]} text-white`}

@@ -100,20 +100,9 @@ export default function Footer() {
           className="flex flex-col sm:flex-row items-center justify-between gap-4 pt-8 text-center sm:text-left"
         >
           <p className="text-sm text-slate-500">
-            © 2026 Gerakan Karya Nyata. Seluruh hak cipta dilindungi.
+            © 2026 Gerakan Karya Nyata x Fullturu Dev (Hanfik). Seluruh hak cipta dilindungi.
           </p>
-          <nav aria-label="Tautan footer" className="flex flex-wrap justify-center gap-x-6 gap-y-2">
-            {navLinks.map((link) => (
-              <a
-                key={link.id}
-                href={`#${link.id}`}
-                onClick={(e) => handleNavClick(e, link.id)}
-                className="text-sm text-slate-500 transition-colors hover:text-white"
-              >
-                {link.label}
-              </a>
-            ))}
-          </nav>
+
         </motion.div>
       </div>
     </footer>

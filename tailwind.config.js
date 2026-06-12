@@ -47,7 +47,7 @@ export default {
         'hero-gradient':
           'radial-gradient(ellipse 80% 50% at 50% -20%, rgba(220,38,38,0.25), transparent), radial-gradient(ellipse 60% 50% at 80% 80%, rgba(37,99,235,0.18), transparent)',
         'cta-gradient':
-          'linear-gradient(135deg, #b91c1c 0%, #1e3a8a 60%, #1e40af 100%)',
+          'linear-gradient(135deg, #b91c1c 0%, #dc2626 40%, #d97706 100%)',
         'gold-gradient': 'linear-gradient(135deg, #fbbf24 0%, #f59e0b 100%)',
         'noise':
           "url(\"data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E\")",
@@ -82,7 +82,8 @@ export default {
         'glow-blue': '0 0 40px -8px rgba(37,99,235,0.45)',
         'glow-gold': '0 0 40px -8px rgba(251,191,36,0.45)',
         card: '0 4px 24px -6px rgba(15,23,42,0.08)',
-        'card-hover': '0 20px 40px -12px rgba(15,23,42,0.18)',
+        'card-hover': '0 20px 48px -12px rgba(220,38,38,0.25)',
+        'card-testimonial': '0 8px 32px -8px rgba(15,23,42,0.12)',
       },
     },
   },
