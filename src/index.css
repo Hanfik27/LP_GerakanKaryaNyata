@@ -1,0 +1,81 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply font-sans text-slate-800 antialiased bg-white;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display tracking-tight;
+  }
+
+  ::selection {
+    @apply bg-merah-600/20 text-merah-700;
+  }
+
+  :focus-visible {
+    @apply outline-none ring-2 ring-merah-500 ring-offset-2 ring-offset-white rounded-sm;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-7xl mx-auto px-5 sm:px-8 lg:px-12;
+  }
+
+  .section-padding {
+    @apply py-20 md:py-28;
+  }
+
+  .eyebrow {
+    @apply inline-flex items-center gap-2 rounded-full border border-merah-200 bg-merah-50 px-4 py-1.5 text-xs sm:text-sm font-semibold uppercase tracking-widest text-merah-700;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-merah-600 px-7 py-3.5 text-sm sm:text-base font-semibold text-white shadow-glow transition-all duration-300 hover:bg-merah-700 hover:shadow-lg hover:-translate-y-0.5 active:translate-y-0 focus-visible:ring-offset-2;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border-2 border-slate-200 bg-white/70 px-7 py-3.5 text-sm sm:text-base font-semibold text-slate-700 backdrop-blur-sm transition-all duration-300 hover:border-biru-600 hover:text-biru-700 hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .btn-light {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-white px-7 py-3.5 text-sm sm:text-base font-bold text-merah-700 shadow-xl transition-all duration-300 hover:bg-emas-50 hover:-translate-y-0.5 active:translate-y-0;
+  }
+
+  .gradient-text {
+    @apply bg-gradient-to-r from-merah-600 via-emas-500 to-biru-600 bg-clip-text text-transparent;
+  }
+
+  .card-surface {
+    @apply rounded-3xl border border-slate-100 bg-white shadow-card transition-all duration-300;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+
+  .bg-grid {
+    background-image: linear-gradient(to right, rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+    background-size: 56px 56px;
+  }
+
+  .bg-grid-light {
+    background-image: linear-gradient(to right, rgba(255, 255, 255, 0.07) 1px, transparent 1px),
+      linear-gradient(to bottom, rgba(255, 255, 255, 0.07) 1px, transparent 1px);
+    background-size: 48px 48px;
+  }
+}
